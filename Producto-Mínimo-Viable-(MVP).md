@@ -64,3 +64,53 @@ Implementación de dos filtros clave:
   4. El usuario revisa, corrige y estructura la receta manualmente antes de guardarla
 
 - Esta funcionalidad combina extracción automática con validación humana para asegurar calidad de los datos
+
+# 🚀 Evolución Post-MVP
+
+Tras el lanzamiento del MVP, el producto evolucionará en fases planificadas para introducir progresivamente funcionalidades avanzadas.
+
+---
+
+## 🧪 Fase 2 – Inventario Inteligente y OCR con IA
+
+- **Granularidad de Ingredientes**: Marcas, tipos, variantes
+- **Perfiles de sabor**: Análisis organoléptico para personalizar sugerencias
+- **Motor de Sustitución Inteligente**: Recomendaciones de alternativas compatibles
+- **OCR con IA Generativa**:
+  - Integración con **API de GPT**
+  - Análisis automático del texto extraído
+  - Estructuración en **formato JSON** sin intervención humana
+
+---
+
+## 🔍 Fase 3 – Funcionalidades Avanzadas
+
+- **Laboratorio de Recetas con IA**:
+  - Generación creativa de nuevas recetas
+  - Personalización por perfil de sabor e ingredientes disponibles
+- **Modo Viaje**:
+  - Inventarios virtuales para explorar recetas según disponibilidad temporal o geográfica
+
+---
+
+## 🌐 Fase 4 – Comunidad y Social
+
+- Compartir recetas
+- Seguir a otros usuarios
+- Calificar recetas
+- Crear "libros de cócteles" públicos  
+  > Inspirado en las colecciones sociales de *Cocktail Flow*
+
+---
+
+## 💰 Fase 5 – Monetización
+
+- Modelo de suscripción **freemium**
+- Referencia: *Cocktail Flow* con suscripciones **mensuales/anuales**
+- Características premium:
+  - OCR ilimitado
+  - Análisis avanzados y personalización intensiva
+
+---
+
+Este roadmap progresivo permite escalar el valor del producto sin perder foco en la experiencia del usuario ni comprometer la agilidad estratégica.
