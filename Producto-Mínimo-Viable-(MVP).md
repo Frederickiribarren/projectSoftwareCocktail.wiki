@@ -47,4 +47,20 @@ Implementación de dos filtros clave:
 
 ### `RF-MVP-06`: Registro de Recetas (Manual)
 
-- Formulario completo para que los usuarios
+- Formulario completo que permite a los usuarios **introducir sus propias recetas**
+- Campos sugeridos: nombre, ingredientes, preparación, categoría, imagen opcional
+
+---
+
+### `RF-MVP-07`: Registro de Recetas (OCR – Nivel 1)
+
+- Inspirado en aplicaciones como *CookBook*
+- Flujo básico:
+
+  1. El usuario **sube una imagen** (foto de receta escrita o impresa)
+  2. El sistema **procesa la imagen con OCR.space**
+     - Se utiliza el paquete `cdsmths/laravel-ocr-space`
+  3. Se presenta el **texto extraído** en un **formulario editable**
+  4. El usuario revisa, corrige y estructura la receta manualmente antes de guardarla
+
+- Esta funcionalidad combina extracción automática con validación humana para asegurar calidad de los datos
