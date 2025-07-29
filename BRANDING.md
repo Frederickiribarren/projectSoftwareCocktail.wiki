@@ -3,11 +3,11 @@
 ## 1. Nombre del Proyecto
 
 **Nombre Propuesto:**  
-*nombre (ojala no usar el del profe jaja)* 
+* CocktailWorld* 
 
 **Justificación:**  
 
-> justificacion
+> La coctelería es un mundo por si sola, juntando personas de todo el globo que desean probar bebidas nuevas, aportar conocimiento y experimentar de un lugar del planeta a otro sin importar el idioma, es por eso que "el mundo de los cócteles" queda perfecto para nuestro proyecto, ofreciendo un servicio como ningún otro de juntar, perfeccionar, crear e innovar en nombre de la coctelería.
 
 ---
 
